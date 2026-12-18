@@ -1,0 +1,456 @@
+{
+  "threshold": 0.8,
+  "eval_sha256_16": "80ef2bfe616d91c8",
+  "python": "3.13.5",
+  "results": {
+    "baseline-v1": {
+      "version": "baseline-v1",
+      "accuracy": 0.8889,
+      "macro_f1": 0.8786,
+      "low_confidence_rate_invalid": 1.0,
+      "avg_confidence_correct": 0.4118,
+      "avg_inference_ms": 1.21,
+      "errors": [
+        {
+          "id": "t122",
+          "expected": "billing",
+          "predicted": "general",
+          "confidence": 0.2948,
+          "case_type": "borderline",
+          "ok": false
+        },
+        {
+          "id": "t124",
+          "expected": "billing",
+          "predicted": "other",
+          "confidence": 0.2888,
+          "case_type": "borderline",
+          "ok": false
+        }
+      ],
+      "train_time_s": 0.33
+    },
+    "candidate-v2": {
+      "version": "candidate-v2",
+      "accuracy": 0.8889,
+      "macro_f1": 0.8786,
+      "low_confidence_rate_invalid": 1.0,
+      "avg_confidence_correct": 0.6934,
+      "avg_inference_ms": 2.68,
+      "errors": [
+        {
+          "id": "t122",
+          "expected": "billing",
+          "predicted": "general",
+          "confidence": 0.4341,
+          "case_type": "borderline",
+          "ok": false
+        },
+        {
+          "id": "t124",
+          "expected": "billing",
+          "predicted": "other",
+          "confidence": 0.3436,
+          "case_type": "borderline",
+          "ok": false
+        }
+      ],
+      "train_time_s": 0.1
+    }
+  },
+  "cases": {
+    "baseline-v1": [
+      {
+        "id": "t101",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.2834,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t102",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.3367,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t103",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.3226,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t105",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.3875,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t106",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.4402,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t107",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.4641,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t108",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.4433,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t109",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.4142,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t111",
+        "expected": "general",
+        "predicted": "general",
+        "confidence": 0.4346,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t112",
+        "expected": "general",
+        "predicted": "general",
+        "confidence": 0.4914,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t114",
+        "expected": "general",
+        "predicted": "general",
+        "confidence": 0.4373,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t116",
+        "expected": "other",
+        "predicted": "other",
+        "confidence": 0.4729,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t118",
+        "expected": "other",
+        "predicted": "other",
+        "confidence": 0.4959,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t119",
+        "expected": "other",
+        "predicted": "other",
+        "confidence": 0.3474,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t121",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.4282,
+        "case_type": "borderline",
+        "ok": true
+      },
+      {
+        "id": "t122",
+        "expected": "billing",
+        "predicted": "general",
+        "confidence": 0.2948,
+        "case_type": "borderline",
+        "ok": false
+      },
+      {
+        "id": "t123",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.3892,
+        "case_type": "borderline",
+        "ok": true
+      },
+      {
+        "id": "t124",
+        "expected": "billing",
+        "predicted": "other",
+        "confidence": 0.2888,
+        "case_type": "borderline",
+        "ok": false
+      },
+      {
+        "id": "t125",
+        "expected": "invalid",
+        "predicted": "other",
+        "confidence": 0.2682,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t126",
+        "expected": "invalid",
+        "predicted": "other",
+        "confidence": 0.3111,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t127",
+        "expected": "invalid",
+        "predicted": "technical",
+        "confidence": 0.3219,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t128",
+        "expected": "invalid",
+        "predicted": "general",
+        "confidence": 0.2613,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t129",
+        "expected": "invalid",
+        "predicted": "general",
+        "confidence": 0.293,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t130",
+        "expected": "invalid",
+        "predicted": "general",
+        "confidence": 0.2658,
+        "case_type": "invalid",
+        "ok": null
+      }
+    ],
+    "candidate-v2": [
+      {
+        "id": "t101",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.4842,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t102",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.5812,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t103",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.404,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t105",
+        "expected": "billing",
+        "predicted": "billing",
+        "confidence": 0.6985,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t106",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.7607,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t107",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.7807,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t108",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.7379,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t109",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.6877,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t111",
+        "expected": "general",
+        "predicted": "general",
+        "confidence": 0.7744,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t112",
+        "expected": "general",
+        "predicted": "general",
+        "confidence": 0.8402,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t114",
+        "expected": "general",
+        "predicted": "general",
+        "confidence": 0.7486,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t116",
+        "expected": "other",
+        "predicted": "other",
+        "confidence": 0.8178,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t118",
+        "expected": "other",
+        "predicted": "other",
+        "confidence": 0.8185,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t119",
+        "expected": "other",
+        "predicted": "other",
+        "confidence": 0.6107,
+        "case_type": "normal",
+        "ok": true
+      },
+      {
+        "id": "t121",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.7275,
+        "case_type": "borderline",
+        "ok": true
+      },
+      {
+        "id": "t122",
+        "expected": "billing",
+        "predicted": "general",
+        "confidence": 0.4341,
+        "case_type": "borderline",
+        "ok": false
+      },
+      {
+        "id": "t123",
+        "expected": "technical",
+        "predicted": "technical",
+        "confidence": 0.6216,
+        "case_type": "borderline",
+        "ok": true
+      },
+      {
+        "id": "t124",
+        "expected": "billing",
+        "predicted": "other",
+        "confidence": 0.3436,
+        "case_type": "borderline",
+        "ok": false
+      },
+      {
+        "id": "t125",
+        "expected": "invalid",
+        "predicted": "technical",
+        "confidence": 0.3331,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t126",
+        "expected": "invalid",
+        "predicted": "other",
+        "confidence": 0.3353,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t127",
+        "expected": "invalid",
+        "predicted": "technical",
+        "confidence": 0.3489,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t128",
+        "expected": "invalid",
+        "predicted": "other",
+        "confidence": 0.2628,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t129",
+        "expected": "invalid",
+        "predicted": "other",
+        "confidence": 0.2883,
+        "case_type": "invalid",
+        "ok": null
+      },
+      {
+        "id": "t130",
+        "expected": "invalid",
+        "predicted": "general",
+        "confidence": 0.2561,
+        "case_type": "invalid",
+        "ok": null
+      }
+    ]
+  },
+  "chosen": "candidate-v2",
+  "run_ids": {
+    "baseline-v1": "9493e7dd86b94a44906d3cdc08bd822e",
+    "candidate-v2": "387a9b72b85a4f5ab41f2843abbb6e8d"
+  }
+}

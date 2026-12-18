@@ -1,0 +1,9 @@
+{
+  "gate": "quality_gate",
+  "status": "passed",
+  "chosen_version": "candidate-v2",
+  "accuracy": 0.8889,
+  "threshold": 0.8,
+  "low_confidence_rate_invalid": 1.0,
+  "low_confidence_ok": true
+}
