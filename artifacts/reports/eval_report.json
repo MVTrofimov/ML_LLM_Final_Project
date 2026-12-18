@@ -9,7 +9,7 @@
       "macro_f1": 0.8786,
       "low_confidence_rate_invalid": 1.0,
       "avg_confidence_correct": 0.4118,
-      "avg_inference_ms": 1.21,
+      "avg_inference_ms": 0.96,
       "errors": [
         {
           "id": "t122",
@@ -28,7 +28,7 @@
           "ok": false
         }
       ],
-      "train_time_s": 0.33
+      "train_time_s": 0.29
     },
     "candidate-v2": {
       "version": "candidate-v2",
@@ -36,7 +36,7 @@
       "macro_f1": 0.8786,
       "low_confidence_rate_invalid": 1.0,
       "avg_confidence_correct": 0.6934,
-      "avg_inference_ms": 2.68,
+      "avg_inference_ms": 2.72,
       "errors": [
         {
           "id": "t122",
@@ -450,7 +450,7 @@
   },
   "chosen": "candidate-v2",
   "run_ids": {
-    "baseline-v1": "9493e7dd86b94a44906d3cdc08bd822e",
-    "candidate-v2": "387a9b72b85a4f5ab41f2843abbb6e8d"
+    "baseline-v1": "dcd5a933ec1b468c8d8cb99f3c147427",
+    "candidate-v2": "5c401a36c80049fda5614fc8842d4ab9"
   }
 }

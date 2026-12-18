@@ -1,15 +1,15 @@
 {
   "released_version": "candidate-v2",
   "model_file": "candidate_v2.joblib",
-  "run_id": "387a9b72b85a4f5ab41f2843abbb6e8d",
+  "run_id": "5c401a36c80049fda5614fc8842d4ab9",
   "accuracy": 0.8889,
   "threshold": 0.8,
   "gate_status": "passed",
-  "git_commit": "0fa2e8db9be1c7cf933cd6e4479ad510067d7279",
-  "released_at": "2026-12-18T18:00:57.063029+00:00",
+  "git_commit": "8c7ced388839d58964a1af8a94280e1694a0f219",
+  "released_at": "2026-12-18T18:02:08.922747+00:00",
   "registry": {
     "name": "ticket-router-model",
-    "version": 6,
+    "version": 1,
     "alias": "champion"
   }
 }
