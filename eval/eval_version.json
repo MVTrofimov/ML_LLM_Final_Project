@@ -1,0 +1,11 @@
+{
+  "version": "v1",
+  "n_cases": 24,
+  "n_normal": 14,
+  "n_invalid": 6,
+  "sha256_16": "80ef2bfe616d91c8",
+  "source": [
+    "data/raw/eval.csv"
+  ],
+  "threshold_accuracy": 0.8
+}

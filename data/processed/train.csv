@@ -1,0 +1,81 @@
+id,category,text,split
+t001,billing,"Nie prishel schet za mart, kak poluchit dublikat?",train
+t002,billing,"I was charged twice for my March subscription, please refund the extra charge.",train
+t003,billing,"Списание произошло дважды за месяц, верните деньги за лишнее списание.",train
+t004,billing,Kak obnovit kartu dlya avtoplatezha v lichnom kabinete?,train
+t005,billing,Can I get an invoice for my company accounting department?,train
+t006,billing,"Hochu oplatit tariff na god srazu, est li skidka za godovuyu oplatu?",train
+t007,billing,"Payment failed but money left my account, what should I do?",train
+t008,billing,"Prishel schet na chuzhuyu familiyu, ispravte rekvizity platelshika.",train
+t009,billing,Do you support payment by installments over several months?,train
+t010,billing,"Schet prishel, no summa otlichaetsya ot toj chto bila na sajte.",train
+t011,billing,"Proshu vistavit schet na novoe yurlico, rekvizity prilagayu.",train
+t012,billing,"Subscription price went up without notification, why did you charge more?",train
+t013,billing,Vozvrat sredstv za oplachenniy no ne okazanniy godovoy tariff.,train
+t014,billing,Nuzhen refund za dvoynoe spisanie 12 maya.,train
+t015,billing,Kak pomenyat sposob oplaty na druguyu bankovskuyu kartu?,train
+t016,billing,"Invoice VAT number is wrong, please fix it before our audit.",train
+t017,billing,Zachem spisali platu za otklyuchennuyu uslugu? Proshu razobratsya.,train
+t018,billing,I need a duplicate receipt for my expense report.,train
+t019,billing,"Oplata proshla uspeshno, no podpiska tak i ne aktivirovalas.",train
+t020,billing,Mozhno li oplachivat po schetu ot yuridicheskogo lica s otsrochkoy?,train
+t021,technical,Prilozhenie padaet pri zapuske na Android 14.,train
+t022,technical,App crashes every time I open the settings screen.,train
+t023,technical,Prilozhenie viletayet na starte posle poslednego obnovleniya.,train
+t024,technical,"Ne gruzitsya stranitsa profilya, krutilka krutitsya beskonechno.",train
+t025,technical,The sync between my devices stopped working yesterday.,train
+t026,technical,Sinhronizatsiya mezhdu telefonom i noutbukom ne rabotaet.,train
+t027,technical,Oshibka 500 pri poptke sohranit formu profilya.,train
+t028,technical,"Login via Google SSO does not work, infinite redirect loop.",train
+t029,technical,"Vhod cherez Google SSO zatsiklivayetsya, pomogite.",train
+t030,technical,Uvedomleniya prihodyat s opozdaniem na dva chasa.,train
+t031,technical,Push notifications do not arrive at all on iOS 17.,train
+t032,technical,"Video v prilozhenii ne vosproizvoditsya, vse vremya buffering.",train
+t033,technical,"Slow performance on large projects, the UI freezes for seconds.",train
+t034,technical,"Tormozit interfejs pri bolshih proektah, vse visnet namiesto raboty.",train
+t035,technical,"Export to PDF gives a corrupted file, nothing helps.",train
+t036,technical,"Web version does not open in Safari, I see only a blank white screen.",train
+t037,technical,"Veb-versiya ne otkrivaetsya v brauzere, bely ekran.",train
+t038,technical,Temnaya tema v mobilnom prilozhenii ne sohranyaetsya posle restarta.,train
+t039,technical,Dark mode setting does not persist after app restart.,train
+t040,technical,Vremya napominaniy sbraivaetsya na znacheniya po umolchaniyu.,train
+t041,general,Kak izmenit parol ot uchetnoy zapisi?,train
+t042,general,How do I change my account password?,train
+t043,general,Podskazite kak pomenyat parol v akkaunte.,train
+t044,general,Gde naiti rukovodstvo polzovatelya i bystryy start?,train
+t045,general,Where can I find the user manual and quick start guide?,train
+t046,general,Kak udalit svoyu uchetnuyu zapis i vse dannye?,train
+t047,general,Can I use one account on several devices at the same time?,train
+t048,general,Mozhno li polzovatsya odnim akkauntom na neskolkih ustroystvah?,train
+t049,general,Kak perenesti dannye na novyy telefon?,train
+t050,general,How do I transfer my data to a new phone?,train
+t051,general,Est li administrativnaya panel dlya komand?,train
+t052,general,Is there a team admin panel and how do I invite colleagues?,train
+t053,general,"Zabil login ot akkaunta, kak vosstanovit dostup?",train
+t054,general,"I forgot my username, how can I recover access to my account?",train
+t055,general,Kak izmenit elektronnoyu pochtu uchetnoy zapisi?,train
+t056,general,Ne ponimatno kak nastroit dvuhfaktornuyu autentifikaciyu.,train
+t057,general,How do I enable two-factor authentication for my account?,train
+t058,general,"Hochu smenit yazyk interfeysa na angliyskiy, gde nastroika?",train
+t059,general,Kak vklyuchit uvedomleniya po elektronnoy pochte?,train
+t060,general,Kakie pravila ispolzovaniya servisa deystvuyut seychas?,train
+t061,other,"Trebuyu udalit moy komentar, eto moe pravo.",train
+t062,other,"Please delete my comment, it is my right.",train
+t063,other,Hochu predlozhit ideyu novoy funktsii dlya produkta.,train
+t064,other,Est li partnerskaya programma dlya agentstv?,train
+t065,other,Do you have a partner program for agencies?,train
+t066,other,"Hochu ostavit otzyv o rabote podderzhki, gde forma?",train
+t067,other,Rasskazhite o vakanisyah v komande podderzhki.,train
+t068,other,Are you hiring support engineers? Send me the details.,train
+t069,other,Kak stat ambassadorom soobshestva?,train
+t070,other,How can I become a community ambassador?,train
+t071,other,"Hochu sotrudnichestvo po reklame, kto otvechaet?",train
+t072,other,"Press inquiry about your product, whom should I contact?",train
+t073,other,Est li API dlya razrabotchikov i gde dokumentatsiya?,train
+t074,other,Tell me about the public API for integrations please.,train
+t075,other,Hochu vzyat intervyu u vashey komandy dlya podkasta.,train
+t076,other,Gde posmotret newsy o novyh funkciah produkta?,train
+t077,other,Can I write a guest post for your blog?,train
+t078,other,Kak popast v zakrytoe soobshestvo beta testirovshikov?,train
+t079,other,Rasskazhite pro programmu nagrazhdeniy za aktivnost.,train
+t080,other,Is there a referral bonus for inviting friends?,train

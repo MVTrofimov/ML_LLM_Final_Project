@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Env — настоящие конфиги и секреты не коммитим
+.env
+
+# MLflow
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Артефакты моделей (получаются запуском pipeline) — но отчёты оставляем
+artifacts/models/*.joblib
+artifacts/logs/
+
+# Airflow
+airflow.db
+airflow.cfg
+airflow_home/
+logs/
+
+# IDE/OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

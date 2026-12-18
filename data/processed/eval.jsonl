@@ -1,0 +1,24 @@
+{"id": "t101", "text": "Deneg snyali dvazhdy za odin mesyats, vernite lishnee spisanie.", "expected_category": "billing", "case_type": "normal"}
+{"id": "t102", "text": "Invoice for Q2 contains a wrong VAT number, please correct it.", "expected_category": "billing", "case_type": "normal"}
+{"id": "t103", "text": "Hello! I paid on Monday but my subscription is still not active.", "expected_category": "billing", "case_type": "normal"}
+{"id": "t105", "text": "Payment failed but the money left my account, help me get a refund.", "expected_category": "billing", "case_type": "normal"}
+{"id": "t106", "text": "Prilozhenie padaet na Android 14 pri otkrytii nastroek.", "expected_category": "technical", "case_type": "normal"}
+{"id": "t107", "text": "The mobile app crashes when I open the settings screen.", "expected_category": "technical", "case_type": "normal"}
+{"id": "t108", "text": "Push uvedomleniya ne prihodyat sovsem na iOS 17.", "expected_category": "technical", "case_type": "normal"}
+{"id": "t109", "text": "Login via Google SSO ends in an infinite redirect loop.", "expected_category": "technical", "case_type": "normal"}
+{"id": "t111", "text": "Podskazite kak pomenyat parol v moem akkaunte.", "expected_category": "general", "case_type": "normal"}
+{"id": "t112", "text": "How do I change my account password?", "expected_category": "general", "case_type": "normal"}
+{"id": "t114", "text": "Zabil login, kak vosstanovit dostup v akkaunt?", "expected_category": "general", "case_type": "normal"}
+{"id": "t116", "text": "Hochu predlozhit ideyu novoy funktsii dlya vashego produkta.", "expected_category": "other", "case_type": "normal"}
+{"id": "t118", "text": "Est li partnerskaya programma dlya agentstv?", "expected_category": "other", "case_type": "normal"}
+{"id": "t119", "text": "Are you hiring support engineers? I want to apply.", "expected_category": "other", "case_type": "normal"}
+{"id": "t121", "text": "Prilozhenie ne pokazyvaet moi scheta posle vhoda.", "expected_category": "technical", "case_type": "borderline"}
+{"id": "t122", "text": "Kak vernut dengi, esli servis ne rabotal tri dnya?", "expected_category": "billing", "case_type": "borderline"}
+{"id": "t123", "text": "Ne prihodyat uvedomleniya o spisaniyakh, vsyo ostalnoe rabotayet.", "expected_category": "technical", "case_type": "borderline"}
+{"id": "t124", "text": "Skolko stoit podpiska i est li skidka dlya studentov?", "expected_category": "billing", "case_type": "borderline"}
+{"id": "t125", "text": "Kakaya eta oshibka?", "expected_category": "invalid", "case_type": "invalid"}
+{"id": "t126", "text": "Test test test 123.", "expected_category": "invalid", "case_type": "invalid"}
+{"id": "t127", "text": ".", "expected_category": "invalid", "case_type": "invalid"}
+{"id": "t128", "text": "aaaaaaaaaaaaaaaaaaaa", "expected_category": "invalid", "case_type": "invalid"}
+{"id": "t129", "text": "!!!???", "expected_category": "invalid", "case_type": "invalid"}
+{"id": "t130", "text": "zzz qqq xxx yyy", "expected_category": "invalid", "case_type": "invalid"}
